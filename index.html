@@ -18,7 +18,7 @@
 
         <!-- Logo -->
         <a href="#" class="logo">
-            <img src="images/logo.png" alt="Talvion IT Academy">
+            <img src="images/talvion-logo.png" alt="Talvion IT Academy">
         </a>
 
         <!-- Navigation -->
@@ -44,27 +44,29 @@
 <!-- ===== HERO SECTION START ===== -->
 <section id="home" class="hero">
 
-    <!-- Background Overlay -->
+    <!-- Background Video -->
+    <video
+        class="hero-video"
+        autoplay
+        muted
+        loop
+        playsinline
+        preload="auto"
+    >
+        <source src="videos/background.mp4" type="video/mp4">
+    </video>
+
+    <!-- Dark Overlay -->
     <div class="hero-overlay"></div>
 
     <!-- Hero Content -->
     <div class="hero-content">
 
-        <!-- Logo -->
-        <img
-            src="images/logo.png"
-            alt="Talvion IT Academy"
-            class="hero-logo"
-        >
-
         <!-- Main Heading -->
         <h1>TALVION</h1>
 
-        <!-- Sub Heading -->
-        <h2>IT ACADEMY</h2>
-
         <!-- Tagline -->
-        <p>
+        <p class="hero-tagline">
             LEARN
             <span>•</span>
             BUILD
@@ -74,6 +76,7 @@
 
         <!-- Buttons -->
         <div class="hero-buttons">
+
             <a href="#courses" class="hero-btn primary-btn">
                 Explore Courses
             </a>
@@ -81,13 +84,14 @@
             <a href="#contact" class="hero-btn secondary-btn">
                 Join Now
             </a>
+
         </div>
 
     </div>
 
     <!-- Scroll Indicator -->
     <div class="scroll-indicator">
-        <span></span>
+        <span class="scroll-line"></span>
         <p>Scroll Down</p>
     </div>
 
@@ -201,83 +205,114 @@
 
 </section>
 <!-- ===== Features Section End ===== -->
- <!-- ====== About / Careers Section Start ====== -->
-<section id="about" class="about-section">
-
+ <!-- ================= ABOUT TALVION SECTION ================= -->
+<section id="about" class="about-talvion">
   <div class="about-container">
 
     <!-- LEFT CONTENT -->
-    <div class="about-content reveal-left">
+    <div class="about-content">
 
-      <span class="section-tag">ABOUT TALVION</span>
+      <span class="about-label">ABOUT TALVION</span>
 
       <h2>
-        Do work that helps people
-        <span>build better careers.</span>
+        Do work that<br />
+        helps people build<br />
+        <span>better careers.</span>
       </h2>
 
       <p class="about-description">
         We are a team of educators, engineers, and career advisors
-        passionate about practical technology learning and student
-        impact.
+        passionate about practical technology learning and student impact.
       </p>
 
       <!-- FEATURES -->
       <div class="about-features">
 
-        <div class="about-feature">
-          <h3>Ownership</h3>
-          <p>
-            Empowering learners and team members to take initiative
-            and build with confidence.
-          </p>
+        <!-- Ownership -->
+        <div class="feature-item">
+          <div class="feature-icon">
+            <i class="fa-solid fa-user"></i>
+          </div>
+
+          <div class="feature-text">
+            <h3>Ownership</h3>
+            <p>
+              Empowering learners and team members to take initiative
+              and build with confidence.
+            </p>
+          </div>
         </div>
 
-        <div class="about-feature">
-          <h3>Continuous Learning</h3>
-          <p>
-            Staying curious and mastering new technologies through
-            practical learning.
-          </p>
+        <!-- Continuous Learning -->
+        <div class="feature-item">
+          <div class="feature-icon">
+            <i class="fa-solid fa-book-open"></i>
+          </div>
+
+          <div class="feature-text">
+            <h3>Continuous Learning</h3>
+            <p>
+              Staying curious and mastering new technologies through
+              practical learning.
+            </p>
+          </div>
         </div>
 
-        <div class="about-feature">
-          <h3>Collaboration</h3>
-          <p>
-            Working closely through mentorship, teamwork and
-            continuous support.
-          </p>
+        <!-- Collaboration -->
+        <div class="feature-item">
+          <div class="feature-icon">
+            <i class="fa-solid fa-users"></i>
+          </div>
+
+          <div class="feature-text">
+            <h3>Collaboration</h3>
+            <p>
+              Working closely through mentorship, teamwork and
+              continuous support.
+            </p>
+          </div>
         </div>
 
-        <div class="about-feature">
-          <h3>Student Impact</h3>
-          <p>
-            Measuring our success by the skills, confidence and
-            outcomes of our learners.
-          </p>
+        <!-- Student Impact -->
+        <div class="feature-item">
+          <div class="feature-icon">
+            <i class="fa-solid fa-chart-line"></i>
+          </div>
+
+          <div class="feature-text">
+            <h3>Student Impact</h3>
+            <p>
+              Measuring our success by the skills, confidence and
+              outcomes of our learners.
+            </p>
+          </div>
         </div>
+
+      </div>
+    </div>
+
+
+    <!-- RIGHT VIDEO -->
+    <div class="about-video-wrapper">
+
+      <div class="video-frame">
+
+        <video
+          class="about-video"
+          controls
+          preload="metadata"
+          playsinline
+        >
+          <source src="videos/talvion-it.mp4" type="video/mp4" />
+          Your browser does not support the video tag.
+        </video>
 
       </div>
 
     </div>
 
-
-    <!-- RIGHT IMAGE -->
-    <div class="about-image reveal-right">
-
-      <div class="image-glow"></div>
-
-      <img
-        src="images/it_store.avif"
-        alt="Talvion IT Academy"
-      >
-
-    </div>
-
   </div>
-
 </section>
-<!-- ================= COURSES SECTION ================= -->
 <section class="courses-section" id="courses">
 
     <div class="courses-container">
@@ -890,199 +925,153 @@ tabs.forEach(tab => {
 });
 
 </script>
-<!-- ================= ADMISSION PROCESS ================= -->
-<section class="admission-section" id="admission">
+<section class="admission-section">
 
-  <div class="admission-container">
+  <!-- Left Image -->
+  <div class="admission-image">
+    <img src="images/admission-process.jpg" alt="Admission Process">
+  </div>
 
-    <!-- Section Heading -->
-    <div class="admission-heading">
+  <!-- Right Content -->
+  <div class="admission-content">
 
-      <span class="section-badge">
-        <span class="badge-icon">✦</span>
-        ADMISSION PROCESS
-      </span>
-
-      <h2>
-        Your 4-step path to your
-        <span>dream career</span>
-      </h2>
-
-      <p>
-        A guided admission journey designed to get you started in days,
-        not weeks.
-      </p>
-
+    <div class="admission-label">
+      <span>✦</span> ADMISSION PROCESS
     </div>
 
+    <h2>
+      Your 4-step path to your
+      <span>dream career</span>
+    </h2>
+
+    <p class="admission-subtitle">
+      A guided admission journey designed to get you started
+      in days, not weeks.
+    </p>
 
     <!-- Steps -->
-    <div class="admission-steps">
+    <div class="steps">
 
       <!-- Step 1 -->
-      <div class="admission-step">
-
-        <div class="step-number">1</div>
-
-        <div class="step-card">
-
-          <div class="step-icon">
-            <svg viewBox="0 0 24 24">
-              <path d="M7 3h10v4H7z"/>
-              <path d="M5 5H4a1 1 0 0 0-1 1v15h14a1 1 0 0 0 1-1v-1"/>
-              <path d="M9 11h6M9 15h6M9 19h4"/>
-            </svg>
-          </div>
-
-          <h3>Apply Online</h3>
-
-          <p>
-            Fill the quick application form to share your goals
-            and background.
-          </p>
-
+      <div class="step">
+        <div class="step-top">
+          <div class="step-number">1</div>
         </div>
-      </div>
 
+        <div class="step-icon">▤</div>
+
+        <h3>Apply Online</h3>
+
+        <p>
+          Fill the quick application form to share your goals
+          and background.
+        </p>
+      </div>
 
       <!-- Step 2 -->
-      <div class="admission-step">
-
-        <div class="step-number">2</div>
-
-        <div class="step-card">
-
-          <div class="step-icon">
-            <svg viewBox="0 0 24 24">
-              <path d="M22 16.92v3a2 2 0 0 1-2.18 2
-              19.79 19.79 0 0 1-8.63-3.07
-              19.5 19.5 0 0 1-6-6
-              19.79 19.79 0 0 1-3.07-8.67
-              A2 2 0 0 1 4.11 2h3a2 2 0 0 1
-              2 1.72c.12.9.33 1.78.62 2.63
-              a2 2 0 0 1-.45 2.11L8 9.73
-              a16 16 0 0 0 6 6l1.27-1.27
-              a2 2 0 0 1 2.11-.45
-              c.85.29 1.73.5 2.63.62
-              A2 2 0 0 1 22 16.92z"/>
-            </svg>
-          </div>
-
-          <h3>Counselling Call</h3>
-
-          <p>
-            Our career counsellor calls you to recommend
-            the right program.
-          </p>
-
+      <div class="step">
+        <div class="step-top">
+          <div class="step-number">2</div>
         </div>
-      </div>
 
+        <div class="step-icon">⌕</div>
+
+        <h3>Counselling Call</h3>
+
+        <p>
+          Our career counsellor calls you to recommend
+          the right program.
+        </p>
+      </div>
 
       <!-- Step 3 -->
-      <div class="admission-step">
-
-        <div class="step-number">3</div>
-
-        <div class="step-card">
-
-          <div class="step-icon">
-            <svg viewBox="0 0 24 24">
-              <path d="M4 5a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v15l-4-2-4 2-4-2-4 2z"/>
-              <path d="M8 8h8M8 12h6"/>
-            </svg>
-          </div>
-
-          <h3>Enroll & Onboard</h3>
-
-          <p>
-            Pay the fee, get your LMS access and join
-            the upcoming batch.
-          </p>
-
+      <div class="step">
+        <div class="step-top">
+          <div class="step-number">3</div>
         </div>
-      </div>
 
+        <div class="step-icon">▤</div>
+
+        <h3>Enroll &amp; Onboard</h3>
+
+        <p>
+          Pay the fee, get your LMS access and join
+          the upcoming batch.
+        </p>
+      </div>
 
       <!-- Step 4 -->
-      <div class="admission-step">
-
-        <div class="step-number">4</div>
-
-        <div class="step-card">
-
-          <div class="step-icon">
-            <svg viewBox="0 0 24 24">
-              <path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5
-              5-2c.71-.84.7-2.13-.09-2.91
-              a2.18 2.18 0 0 0-2.91-.09z"/>
-              <path d="m12 15-3-3a22 22 0 0 1
-              2-3.95A12.88 12.88 0 0 1
-              22 2c0 2.72-.78 7.5-6 10
-              a22.35 22.35 0 0 1-4 3z"/>
-              <path d="M9 12H4l-2 3h7M12 15v5l3 2 1-7"/>
-            </svg>
-          </div>
-
-          <h3>Learn & Get Placed</h3>
-
-          <p>
-            Live classes, real-world projects, mock interviews
-            and placement support.
-          </p>
-
+      <div class="step">
+        <div class="step-top">
+          <div class="step-number">4</div>
         </div>
+
+        <div class="step-icon">⌁</div>
+
+        <h3>Learn &amp; Get Placed</h3>
+
+        <p>
+          Live classes, real-world projects, mock interviews
+          and placement support.
+        </p>
       </div>
 
     </div>
 
-
-    <!-- CTA -->
-    <div class="admission-cta">
-      <a href="#contact" class="admission-btn">
-        Request a Call Back
-        <span>→</span>
-      </a>
-    </div>
+    <a href="#" class="callback-btn">
+      Request a Call Back <span>→</span>
+    </a>
+    <div class="bottom-highlight">
+    <span>✦ Industry-Ready Skills</span>
+    <span>✦ Real-World Projects</span>
+    <span>✦ Career Guidance</span>
+    <span>✦ Placement Support</span>
+</div>
 
   </div>
 
 </section>
-<!-- ================= CAREER SECTION ================= -->
-<section id="career" class="career-section">
+<section class="career-section">
+  <div class="career-content">
 
-  <div class="career-container">
+    <div class="career-text">
+      <span class="career-label">CAREER</span>
 
-    <div class="career-content">
+      <h1>
+        Spread your<br>
+        wings at<br>
+        <span>Talvion</span>
+      </h1>
 
-      <div class="career-left">
-        <span class="career-small-title">CAREER</span>
+      <p>
+        We’ll help you develop your talent and build the skills you need
+        to move forward in your career. Learn, collaborate and grow with Talvion.
+      </p>
 
-        <h2>
-          Spread your<br>
-          wings at<br>
-          <span>Talvion</span>
-        </h2>
+      <a href="#" class="read-more">
+        READ MORE <span>→</span>
+      </a>
+    </div>
 
-        <p>
-          We'll help you develop your talent and build the skills you need
-          to move forward in your career. Learn, collaborate and grow with Talvion.
-        </p>
+    <div class="career-image">
+      <img src="images/meet.png" alt="Talvion Team">
+    </div>
 
-        <a href="#contact" class="career-read-more">
-          READ MORE <span>→</span>
-        </a>
-      </div>
+    <div class="career-card">
+      <span class="card-label">CAREERS AT TALVION</span>
 
+      <h2>Our most valuable<br>assets are our people</h2>
+
+      <p>
+        Great minds working together to learn, grow and build a better future.
+      </p>
+
+      <a href="#">
+        JOIN TALVION <span>→</span>
+      </a>
     </div>
 
   </div>
-
-  <!-- TEAM PHOTO -->
-  <div class="career-photo">
-    <img src="assets/images/career-team.jpg" alt="Talvion Team">
-  </div>
-
 </section>
     <script src="script.js"></script>
 </body>
